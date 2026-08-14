@@ -1,0 +1,2011 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Doha Capital Finance</title>
+
+
+    <style>
+
+        /* =========================================
+           DOHA CAPITAL FINANCE
+           ARABIAN BLUE & WHITE DESIGN
+           ========================================= */
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #10233f;
+            background: #ffffff;
+        }
+
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+        /* =========================================
+           COLORS
+           ========================================= */
+
+        :root {
+
+            --blue: #0757b5;
+
+            --dark-blue: #06356d;
+
+            --light-blue: #eaf5ff;
+
+            --gold: #c9a227;
+
+            --dark: #10233f;
+
+            --white: #ffffff;
+
+            --gray: #68778c;
+
+        }
+
+
+
+        /* =========================================
+           HEADER
+           ========================================= */
+
+        header {
+
+            width: 100%;
+
+            background: rgba(255,255,255,0.97);
+
+            border-bottom: 1px solid #e5ebf3;
+
+            padding: 15px 6%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+        }
+
+
+
+        /* =========================================
+           LOGO
+           ========================================= */
+
+        .logo {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+        }
+
+
+        .logo-symbol {
+
+            width: 52px;
+
+            height: 52px;
+
+            background: linear-gradient(
+                145deg,
+                #0757b5,
+                #06356d
+            );
+
+            color: white;
+
+            border-radius: 14px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            border: 2px solid var(--gold);
+
+            box-shadow:
+                0 6px 20px rgba(7,87,181,0.25);
+
+        }
+
+
+        .logo-text {
+
+            font-size: 19px;
+
+            font-weight: bold;
+
+            color: var(--blue);
+
+        }
+
+
+        .logo-text span {
+
+            display: block;
+
+            color: var(--gold);
+
+            font-size: 9px;
+
+            letter-spacing: 2px;
+
+            margin-top: 4px;
+
+        }
+
+
+
+        /* =========================================
+           NAVIGATION
+           ========================================= */
+
+        nav {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 22px;
+
+        }
+
+
+        nav > a,
+        .dropdown-button {
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+            color: var(--dark);
+
+        }
+
+
+        nav > a:hover,
+        .dropdown-button:hover {
+
+            color: var(--blue);
+
+        }
+
+
+        .dropdown {
+
+            position: relative;
+
+        }
+
+
+        .dropdown-button {
+
+            background: none;
+
+            border: none;
+
+            cursor: pointer;
+
+            font-family: inherit;
+
+        }
+
+
+        .arrow {
+
+            font-size: 9px;
+
+            margin-left: 4px;
+
+            color: var(--gold);
+
+        }
+
+
+        .dropdown-content {
+
+            display: none;
+
+            position: absolute;
+
+            top: 28px;
+
+            left: -15px;
+
+            min-width: 205px;
+
+            background: white;
+
+            border-radius: 8px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 15px 35px rgba(0,0,0,0.15);
+
+            border-top: 3px solid var(--gold);
+
+        }
+
+
+        .dropdown-content a {
+
+            display: block;
+
+            padding: 14px 17px;
+
+            font-size: 14px;
+
+            color: var(--dark);
+
+        }
+
+
+        .dropdown-content a:hover {
+
+            background: var(--light-blue);
+
+            color: var(--blue);
+
+        }
+
+
+        .dropdown:hover .dropdown-content {
+
+            display: block;
+
+        }
+
+
+        .contact-button {
+
+            background: var(--blue);
+
+            color: white !important;
+
+            padding: 11px 19px;
+
+            border-radius: 7px;
+
+        }
+
+
+        .contact-button:hover {
+
+            background: var(--dark-blue);
+
+        }
+
+
+
+        /* =========================================
+           HERO
+           ========================================= */
+
+        .hero {
+
+            min-height: 680px;
+
+            position: relative;
+
+            overflow: hidden;
+
+            background:
+
+                linear-gradient(
+                    110deg,
+                    #f5fbff 0%,
+                    #ffffff 52%,
+                    #e8f4ff 100%
+                );
+
+            display: flex;
+
+            align-items: center;
+
+            padding: 70px 8%;
+
+        }
+
+
+        /* Arabian geometric pattern */
+
+        .hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 450px;
+
+            height: 450px;
+
+            right: -120px;
+
+            top: -120px;
+
+            border-radius: 50%;
+
+            border: 55px solid rgba(7,87,181,0.05);
+
+        }
+
+
+        .hero-content {
+
+            width: 52%;
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+
+        .arabic-label {
+
+            color: var(--gold);
+
+            font-size: 13px;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .hero h1 {
+
+            font-size: 56px;
+
+            line-height: 1.08;
+
+            color: var(--dark);
+
+            margin-bottom: 23px;
+
+        }
+
+
+        .hero h1 span {
+
+            color: var(--blue);
+
+        }
+
+
+        .hero p {
+
+            color: var(--gray);
+
+            font-size: 18px;
+
+            line-height: 1.8;
+
+            max-width: 600px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .hero-buttons {
+
+            display: flex;
+
+            gap: 15px;
+
+        }
+
+
+        .primary-button {
+
+            background: var(--blue);
+
+            color: white;
+
+            padding: 15px 25px;
+
+            border-radius: 7px;
+
+            font-weight: bold;
+
+            box-shadow:
+                0 8px 20px rgba(7,87,181,0.2);
+
+        }
+
+
+        .secondary-button {
+
+            background: white;
+
+            color: var(--blue);
+
+            border: 1px solid var(--blue);
+
+            padding: 15px 25px;
+
+            border-radius: 7px;
+
+            font-weight: bold;
+
+        }
+
+
+
+        /* =========================================
+           ARABIAN HERO ART
+           ========================================= */
+
+        .arabian-art {
+
+            position: absolute;
+
+            right: 5%;
+
+            bottom: 0;
+
+            width: 43%;
+
+            height: 530px;
+
+        }
+
+
+        .moon {
+
+            position: absolute;
+
+            width: 130px;
+
+            height: 130px;
+
+            border-radius: 50%;
+
+            background: #ffffff;
+
+            top: 50px;
+
+            right: 130px;
+
+            box-shadow:
+                0 0 50px rgba(201,162,39,0.2);
+
+        }
+
+
+        .moon::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 125px;
+
+            height: 125px;
+
+            border-radius: 50%;
+
+            background: #eaf4ff;
+
+            left: -35px;
+
+            top: -12px;
+
+        }
+
+
+        .sky-star {
+
+            position: absolute;
+
+            color: var(--gold);
+
+            font-size: 20px;
+
+        }
+
+
+        .star1 {
+            top: 80px;
+            right: 300px;
+        }
+
+
+        .star2 {
+            top: 150px;
+            right: 60px;
+        }
+
+
+        .star3 {
+            top: 210px;
+            right: 240px;
+        }
+
+
+        /* Mosque */
+
+        .mosque {
+
+            position: absolute;
+
+            bottom: 100px;
+
+            left: 100px;
+
+            width: 350px;
+
+            height: 210px;
+
+        }
+
+
+        .mosque-body {
+
+            position: absolute;
+
+            bottom: 0;
+
+            left: 70px;
+
+            width: 220px;
+
+            height: 120px;
+
+            background: white;
+
+            border: 2px solid #dbe8f5;
+
+            border-radius: 5px 5px 0 0;
+
+        }
+
+
+        .dome {
+
+            position: absolute;
+
+            width: 130px;
+
+            height: 75px;
+
+            left: 115px;
+
+            top: 15px;
+
+            background: var(--blue);
+
+            border-radius: 80px 80px 0 0;
+
+        }
+
+
+        .dome::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 7px;
+
+            height: 30px;
+
+            background: var(--gold);
+
+            top: -25px;
+
+            left: 61px;
+
+        }
+
+
+        .dome::before {
+
+            content: "◆";
+
+            position: absolute;
+
+            color: var(--gold);
+
+            top: -48px;
+
+            left: 57px;
+
+            font-size: 15px;
+
+        }
+
+
+        .minaret {
+
+            position: absolute;
+
+            width: 30px;
+
+            height: 180px;
+
+            background: white;
+
+            border: 2px solid #dbe8f5;
+
+            bottom: 0;
+
+            right: 35px;
+
+        }
+
+
+        .minaret::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 48px;
+
+            height: 15px;
+
+            background: var(--blue);
+
+            top: 25px;
+
+            left: -10px;
+
+            border-radius: 4px;
+
+        }
+
+
+        .minaret::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 48px;
+
+            height: 55px;
+
+            background: var(--blue);
+
+            border-radius: 50% 50% 0 0;
+
+            top: -40px;
+
+            left: -10px;
+
+        }
+
+
+        .arch {
+
+            position: absolute;
+
+            width: 40px;
+
+            height: 70px;
+
+            background: var(--light-blue);
+
+            border-radius: 40px 40px 0 0;
+
+            bottom: 0;
+
+        }
+
+
+        .arch1 {
+            left: 25px;
+        }
+
+
+        .arch2 {
+            left: 90px;
+        }
+
+
+        .arch3 {
+            left: 155px;
+        }
+
+
+
+        /* Desert */
+
+        .desert {
+
+            position: absolute;
+
+            bottom: 0;
+
+            left: -10%;
+
+            width: 125%;
+
+            height: 170px;
+
+            background: #f5efd9;
+
+            border-radius: 50% 50% 0 0;
+
+        }
+
+
+        .desert2 {
+
+            position: absolute;
+
+            bottom: -50px;
+
+            right: -10%;
+
+            width: 100%;
+
+            height: 160px;
+
+            background: #e9ddbb;
+
+            border-radius: 50% 50% 0 0;
+
+        }
+
+
+
+        /* =========================================
+           SERVICES
+           ========================================= */
+
+        .services {
+
+            padding: 90px 8%;
+
+            background: white;
+
+            text-align: center;
+
+        }
+
+
+        .section-label {
+
+            color: var(--gold);
+
+            font-size: 13px;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .section-title {
+
+            font-size: 38px;
+
+            color: var(--dark);
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .section-description {
+
+            max-width: 680px;
+
+            margin: 0 auto 50px;
+
+            color: var(--gray);
+
+            line-height: 1.7;
+
+        }
+
+
+        .service-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 22px;
+
+            text-align: left;
+
+        }
+
+
+        .service-card {
+
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 12px;
+
+            border: 1px solid #e2e9f2;
+
+            transition: 0.3s;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+        .service-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            height: 4px;
+
+            width: 100%;
+
+            top: 0;
+
+            left: 0;
+
+            background: var(--gold);
+
+        }
+
+
+        .service-card:hover {
+
+            transform: translateY(-7px);
+
+            box-shadow:
+                0 18px 40px rgba(7,87,181,0.10);
+
+        }
+
+
+        .service-icon {
+
+            width: 54px;
+
+            height: 54px;
+
+            border-radius: 12px;
+
+            background: var(--light-blue);
+
+            color: var(--blue);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 25px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .service-card h3 {
+
+            color: var(--dark);
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .service-card p {
+
+            color: var(--gray);
+
+            line-height: 1.6;
+
+            font-size: 14px;
+
+        }
+
+
+
+        /* =========================================
+           ARABIAN PATTERN SECTION
+           ========================================= */
+
+        .pattern-section {
+
+            padding: 25px;
+
+            background: var(--blue);
+
+            text-align: center;
+
+            color: white;
+
+            font-size: 28px;
+
+            letter-spacing: 14px;
+
+        }
+
+
+
+        /* =========================================
+           ABOUT
+           ========================================= */
+
+        .about {
+
+            padding: 90px 8%;
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #06356d,
+                    #0757b5
+                );
+
+            color: white;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+        .about::after {
+
+            content: "✦  ◇  ✦  ◇  ✦";
+
+            position: absolute;
+
+            right: -30px;
+
+            top: 30px;
+
+            font-size: 70px;
+
+            color: rgba(255,255,255,0.05);
+
+        }
+
+
+        .about-content {
+
+            max-width: 850px;
+
+            margin: auto;
+
+            text-align: center;
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+
+        .about h2 {
+
+            font-size: 38px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .about p {
+
+            color: #e9f3ff;
+
+            font-size: 17px;
+
+            line-height: 1.9;
+
+        }
+
+
+
+        /* =========================================
+           CONTACT
+           ========================================= */
+
+        .contact {
+
+            padding: 90px 8%;
+
+            text-align: center;
+
+            background: #f8fbff;
+
+        }
+
+
+        .email-box {
+
+            display: inline-block;
+
+            margin-top: 15px;
+
+            padding: 18px 25px;
+
+            background: white;
+
+            border: 1px solid #cfe0f2;
+
+            border-radius: 8px;
+
+            color: var(--blue);
+
+            font-weight: bold;
+
+            box-shadow:
+                0 8px 25px rgba(0,0,0,0.05);
+
+        }
+
+
+
+        /* =========================================
+           FOOTER
+           ========================================= */
+
+        footer {
+
+            background: #081a31;
+
+            color: white;
+
+            padding: 30px 8%;
+
+            text-align: center;
+
+        }
+
+
+        footer strong {
+
+            color: white;
+
+            font-size: 18px;
+
+        }
+
+
+        footer p {
+
+            margin-top: 10px;
+
+            color: #9eafc5;
+
+            font-size: 13px;
+
+            line-height: 1.6;
+
+        }
+
+
+
+        /* =========================================
+           MOBILE
+           ========================================= */
+
+        @media (max-width: 1000px) {
+
+            header {
+
+                flex-direction: column;
+
+                gap: 18px;
+
+            }
+
+
+            nav {
+
+                flex-wrap: wrap;
+
+                justify-content: center;
+
+            }
+
+
+            .hero {
+
+                min-height: auto;
+
+                padding: 70px 6% 450px;
+
+            }
+
+
+            .hero-content {
+
+                width: 100%;
+
+                text-align: center;
+
+            }
+
+
+            .hero p {
+
+                margin-left: auto;
+
+                margin-right: auto;
+
+            }
+
+
+            .hero-buttons {
+
+                justify-content: center;
+
+            }
+
+
+            .arabian-art {
+
+                width: 90%;
+
+                right: 5%;
+
+                height: 390px;
+
+            }
+
+
+            .service-grid {
+
+                grid-template-columns: 1fr 1fr;
+
+            }
+
+        }
+
+
+
+        @media (max-width: 650px) {
+
+            header {
+
+                padding: 15px 4%;
+
+            }
+
+
+            nav {
+
+                gap: 10px;
+
+            }
+
+
+            nav > a,
+            .dropdown-button {
+
+                font-size: 11px;
+
+            }
+
+
+            .contact-button {
+
+                padding: 9px 12px;
+
+            }
+
+
+            .hero {
+
+                padding-left: 5%;
+
+                padding-right: 5%;
+
+                padding-bottom: 380px;
+
+            }
+
+
+            .hero h1 {
+
+                font-size: 38px;
+
+            }
+
+
+            .hero p {
+
+                font-size: 15px;
+
+            }
+
+
+            .hero-buttons {
+
+                flex-direction: column;
+
+            }
+
+
+            .arabian-art {
+
+                transform: scale(0.75);
+
+                transform-origin: bottom center;
+
+            }
+
+
+            .service-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .section-title {
+
+                font-size: 30px;
+
+            }
+
+
+            .about h2 {
+
+                font-size: 30px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER
+         ========================================= -->
+
+    <header>
+
+
+        <!-- LOGO -->
+
+        <a href="#" class="logo">
+
+            <div class="logo-symbol">
+                DCF
+            </div>
+
+            <div class="logo-text">
+
+                Doha Capital Finance
+
+                <span>
+                    CAPITAL • GROWTH • FUTURE
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- NAVIGATION -->
+
+        <nav>
+
+
+            <a href="#">
+                Home
+            </a>
+
+
+
+            <!-- PERSONAL -->
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+
+                    Personal
+
+                    <span class="arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+
+                <div class="dropdown-content">
+
+                    <a href="#">
+                        Personal Finance
+                    </a>
+
+                    <a href="#">
+                        Personal Loans
+                    </a>
+
+                    <a href="#">
+                        Financial Planning
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- BUSINESS -->
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+
+                    Business
+
+                    <span class="arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+
+                <div class="dropdown-content">
+
+                    <a href="#">
+                        Business Finance
+                    </a>
+
+                    <a href="#">
+                        Business Loans
+                    </a>
+
+                    <a href="#">
+                        Business Growth
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- LOANS -->
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+
+                    Loans
+
+                    <span class="arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+
+                <div class="dropdown-content">
+
+                    <a href="#">
+                        Personal Loans
+                    </a>
+
+                    <a href="#">
+                        Business Loans
+                    </a>
+
+                    <a href="#">
+                        Loan Information
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- INSURANCE -->
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+
+                    Insurance
+
+                    <span class="arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+
+                <div class="dropdown-content">
+
+                    <a href="#">
+                        Insurance Options
+                    </a>
+
+                    <a href="#">
+                        Protection
+                    </a>
+
+                    <a href="#">
+                        Insurance Information
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- BANKING -->
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+
+                    Banking
+
+                    <span class="arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+
+                <div class="dropdown-content">
+
+                    <a href="#">
+                        Banking Services
+                    </a>
+
+                    <a href="#">
+                        Savings
+                    </a>
+
+                    <a href="#">
+                        Financial Services
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <a href="#contact" class="contact-button">
+                Contact Us
+            </a>
+
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================================
+         HERO
+         ========================================= -->
+
+    <section class="hero">
+
+
+        <div class="hero-content">
+
+
+            <div class="arabic-label">
+
+                DOHA • CAPITAL • FINANCE
+
+            </div>
+
+
+            <h1>
+
+                Your vision.
+
+                <br>
+
+                Our capital.
+
+                <br>
+
+                <span>
+                    Your future.
+                </span>
+
+            </h1>
+
+
+            <p>
+
+                Doha Capital Finance aims to help individuals
+                and businesses explore responsible financing
+                solutions, access suitable loan opportunities,
+                and plan for sustainable financial growth.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#services"
+                    class="primary-button"
+                >
+
+                    Explore Our Services
+
+                </a>
+
+
+                <a
+                    href="#contact"
+                    class="secondary-button"
+                >
+
+                    Contact Us
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =====================================
+             ARABIAN ILLUSTRATION
+             ===================================== -->
+
+        <div class="arabian-art">
+
+
+            <div class="moon"></div>
+
+
+            <div class="sky-star star1">
+                ✦
+            </div>
+
+
+            <div class="sky-star star2">
+                ✦
+            </div>
+
+
+            <div class="sky-star star3">
+                ✦
+            </div>
+
+
+
+            <!-- MOSQUE -->
+
+            <div class="mosque">
+
+
+                <div class="mosque-body">
+
+                    <div class="arch arch1"></div>
+
+                    <div class="arch arch2"></div>
+
+                    <div class="arch arch3"></div>
+
+                </div>
+
+
+                <div class="dome"></div>
+
+
+                <div class="minaret"></div>
+
+
+            </div>
+
+
+
+            <!-- DESERT -->
+
+            <div class="desert"></div>
+
+            <div class="desert2"></div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         ARABIAN PATTERN
+         ========================================= -->
+
+    <div class="pattern-section">
+
+        ✦ ◇ ✦ ◇ ✦ ◇ ✦ ◇ ✦
+
+    </div>
+
+
+
+    <!-- =========================================
+         SERVICES
+         ========================================= -->
+
+    <section
+        class="services"
+        id="services"
+    >
+
+
+        <div class="section-label">
+
+            FINANCIAL SOLUTIONS
+
+        </div>
+
+
+        <h2 class="section-title">
+
+            Designed Around Your Goals
+
+        </h2>
+
+
+        <p class="section-description">
+
+            Explore financial services designed to help
+            individuals and businesses understand their
+            financing options and make informed decisions.
+
+        </p>
+
+
+
+        <div class="service-grid">
+
+
+            <!-- PERSONAL -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    $
+                </div>
+
+                <h3>
+                    Personal Finance
+                </h3>
+
+                <p>
+                    Explore personal financing options
+                    designed around individual financial
+                    goals and responsible borrowing.
+                </p>
+
+            </div>
+
+
+
+            <!-- BUSINESS -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    ◈
+                </div>
+
+                <h3>
+                    Business Finance
+                </h3>
+
+                <p>
+                    Financing information for businesses
+                    seeking capital to support operations,
+                    expansion and sustainable growth.
+                </p>
+
+            </div>
+
+
+
+            <!-- LOANS -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    ✓
+                </div>
+
+                <h3>
+                    Loans
+                </h3>
+
+                <p>
+                    Learn about loan options, borrowing
+                    considerations and responsible financial
+                    planning.
+                </p>
+
+            </div>
+
+
+
+            <!-- INSURANCE -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    ♢
+                </div>
+
+                <h3>
+                    Insurance
+                </h3>
+
+                <p>
+                    Explore information about financial
+                    protection and insurance solutions.
+                </p>
+
+            </div>
+
+
+
+            <!-- BANKING -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    +
+                </div>
+
+                <h3>
+                    Banking
+                </h3>
+
+                <p>
+                    Explore banking and financial management
+                    services for personal and business needs.
+                </p>
+
+            </div>
+
+
+
+            <!-- INVESTMENT -->
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    ↗
+                </div>
+
+                <h3>
+                    Business Growth
+                </h3>
+
+                <p>
+                    Learn about responsible approaches to
+                    capital planning, investment and company
+                    growth.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         ABOUT / HOW WE HELP
+         ========================================= -->
+
+    <section class="about">
+
+
+        <div class="about-content">
+
+
+            <div class="section-label">
+                OUR PURPOSE
+            </div>
+
+
+            <h2>
+                Helping People Build Their Future
+            </h2>
+
+
+            <!--
+                COMPANY MESSAGE
+
+                This section explains how Doha Capital
+                Finance aims to help customers.
+            -->
+
+
+            <p>
+
+                At Doha Capital Finance, our goal is to help
+                people and businesses understand their
+                financial options and make responsible
+                financing decisions. We aim to support
+                eligible customers in exploring suitable
+                loan solutions while helping businesses
+                consider how additional capital may support
+                sustainable growth.
+
+                <br><br>
+
+                We believe that responsible borrowing,
+                careful planning, transparency and informed
+                financial decisions can help individuals and
+                companies work toward a stronger financial
+                future.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         CONTACT
+         ========================================= -->
+
+    <section
+        class="contact"
+        id="contact"
+    >
+
+
+        <div class="section-label">
+            GET IN TOUCH
+        </div>
+
+
+        <h2 class="section-title">
+
+            Contact Doha Capital Finance
+
+        </h2>
+
+
+        <p class="section-description">
+
+            Have a question about our services?
+            Contact us by email.
+
+        </p>
+
+
+        <a
+            href="mailto:Danielfavour1223@gmail.com"
+            class="email-box"
+        >
+
+            Danielfavour1223@gmail.com
+
+        </a>
+
+
+    </section>
+
+
+
+    <!-- =========================================
+         FOOTER
+         ========================================= -->
+
+    <footer>
+
+
+        <strong>
+            Doha Capital Finance
+        </strong>
+
+
+        <p>
+
+            CAPITAL • GROWTH • FUTURE
+
+        </p>
+
+
+        <p>
+
+            © 2026 Doha Capital Finance.
+            All rights reserved.
+
+        </p>
+
+
+        <p>
+
+            This demonstration website provides general
+            financial information and does not guarantee
+            loan approval, investment returns or financial
+            outcomes.
+
+        </p>
+
+
+    </footer>
+
+
+</body>
+
+</html>
